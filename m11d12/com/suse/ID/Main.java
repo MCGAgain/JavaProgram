@@ -1,12 +1,5 @@
 import java.util.*;
 import java.time.LocalDate;
-<<<<<<< HEAD
-import java.time.LocalDateTime;
- 
-=======
-import java.util.Scanner;
-
->>>>>>> d5eab01 (♻️ refactor(ID): 移除未使用的 java.math 导入)
 class CardID {
     private String cardNum;
      
