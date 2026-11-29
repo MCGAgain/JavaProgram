@@ -1,0 +1,28 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "m11d29.Main",
+            "projectName": "JavaProgram_4178090d"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "com.suse.WordCound2.Main",
+            "projectName": "JavaProgram_4178090d"
+        },
+        {
+            "name": "C++ LLDB Debug",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${fileDirname}/${fileBasenameNoExtension}",
+            "args": [],
+            "cwd": "${fileDirname}",
+            "preLaunchTask": "clang++ build active file",
+            "terminal": "integrated"
+        }
+    ]
+}
