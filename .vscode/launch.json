@@ -5,6 +5,13 @@
             "name": "Main",
             "request": "launch",
             "mainClass": "m11d29.edit.Main",
+            "projectName": "JavaProgram_4178090d"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "m11d29.edit.Main",
             "projectName": "JavaProgram_7b288878"
         },
         {
